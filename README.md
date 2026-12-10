@@ -11,6 +11,3 @@ informatika libre office proiektua
 	kontsultak
 ## Danel:
 	pankarta eta gidoiaren plangintza
-
-
-camibiod<vihadbsg
