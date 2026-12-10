@@ -13,4 +13,4 @@ informatika libre office proiektua
 	pankarta eta gidoiaren plangintza
 
 
-camibio
+camibiod<vihadbsg
