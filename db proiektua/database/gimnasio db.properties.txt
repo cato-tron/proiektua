@@ -1,4 +1,0 @@
-#HSQL Database Engine 2.3.0
-#Thu Dec 10 17:40:24 CET 2026
-modified=no
-version=2.3.0
